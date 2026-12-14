@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qatape/qatape-mcp",
+  "description": "Pre-launch URL security & secret scanner, offline Supabase RLS SQL auditor, App Store rejection risk checker, and dynamic release badges for Cursor and Claude Code.",
+  "repository": {
+    "url": "https://github.com/qatape/qatape-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://qatape.com/tools",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@qatape/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

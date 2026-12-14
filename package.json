@@ -1,0 +1,39 @@
+{
+  "name": "@qatape/mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for pre-launch security scanning, Supabase RLS SQL auditing, App Store rejection risk checks, and live release badges.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "qatape-mcp": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "qa",
+    "security",
+    "supabase",
+    "rls",
+    "app-store",
+    "pre-launch",
+    "cursor",
+    "claude-code"
+  ],
+  "homepage": "https://qatape.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qatape/qatape-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qatape/qatape-mcp/issues"
+  },
+  "author": "QATape <support@qatape.com> (https://qatape.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
