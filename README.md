@@ -1,6 +1,7 @@
 # QATape MCP Server (`qatape-mcp`)
 
 [![CI](https://github.com/qatape/qatape-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/qatape/qatape-mcp/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/qatape/qatape-mcp/badges/score.svg)](https://glama.ai/mcp/servers/qatape/qatape-mcp)
 [![QATape Pre-Launch](https://qatape.com/api/badge.svg?host=qatape.com&mode=verified)](https://qatape.com/tools)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 
@@ -66,6 +67,13 @@ docker run -i --rm qatape-mcp
 - *"Audit `supabase/migrations/001_init.sql` with `audit_supabase_rls_sql` and patch every critical RLS issue."*
 - *"Check our iOS app submission with `check_app_store_rejection_risk` — we have signup, no in-app delete yet, and Stripe checkout."*
 - *"Generate a QATape score badge for `myapp.com` with score `94`."*
+
+## Try Online on Glama
+
+Inspect `qatape-mcp` on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/qatape/qatape-mcp):
+
+- Browse all 4 tools and check the automated server quality score
+- Test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Free Browser Tools & Human-Verified Release QA
 
